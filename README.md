@@ -1,16 +1,17 @@
 # Conciencia Digital – Actividad 10: Algoritmos y Marco Legal del Uso de Celulares en el Aula (Ley 15.678) (LPR 2026)
 
-Simulador en **Python** del filtro de decisiones que aplica un docente o el sistema escolar para saber si un estudiante puede usar el celular en el aula, según la **Ley 15.678** de la Provincia de Buenos Aires. Se resuelve con un diagrama de flujo y una estructura `if` / `elif` / `else`.
+Simulador en **Python** del filtro de decisiones que aplica un docente o el sistema escolar para saber si un estudiante puede usar el celular en el aula, según la **Ley 15.678** de la Provincia de Buenos Aires. Se resuelve con un diagrama de flujo (simbología estándar de la Actividad 9) y una estructura `if` / `elif` / `else`.
 
 **E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Autor y repositorio
 
-| Integrante | Rol |
+| Dato | Valor |
 |---|---|
-| Ian Quiroga | Script `ley_celulares.py` y pruebas de las tres ramas |
-| Santino Laudati | Informe APA v7, cuestionario y manual del programador |
-| Dante Iglesias | Diagrama de flujo, capturas y repositorio |
+| Estudiante | Ian Quiroga |
+| Cuenta de GitHub (propietario) | [pachusUwu](https://github.com/pachusUwu) |
+| Repositorio | https://github.com/pachusUwu/conciencia-digital |
+| Rama | `main` |
 
 ## Lógica de decisión
 
@@ -42,6 +43,6 @@ python src\ley_celulares.py
 
 - [Informe APA v7](docs/InformeEEST1_LPR2026_ACT10_Ley_Quiroga_v1.0.0.pdf)
 - [Manual del programador (md)](docs/manuales/manual_programador_v1.0.0.md) · [pdf](docs/manuales/manual_programador_v1.0.0.pdf)
-- Evidencias: `capturas/diagrama_flujo.png`, `capturas/ejecucion_acceso_permitido.png`, `capturas/ejecucion_canalizacion.png`, `capturas/ejecucion_restriccion.png`
+- Evidencias: `capturas/diagrama_flujo.png` (simbología estándar de la Actividad 9), `capturas/ejecucion_acceso_permitido.png`, `capturas/ejecucion_canalizacion.png`, `capturas/ejecucion_restriccion.png`
 
 Licencia MIT (uso escolar) – ver [LICENSE](LICENSE).

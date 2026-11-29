@@ -2,7 +2,8 @@
 # Laboratorio de Programación (LPR 5° Año) — E.E.S.T. N° 1 "Eduardo Ader" - Vicente López
 # ACTIVIDAD 10 BIS: Simulador de Normativa de Celulares en el Aula (Ley 15.678)
 # DOCENTE: Mansilla Muñoz York Elías
-# ESTUDIANTES: QUIROGA, Ian - LAUDATI, Santino - IGLESIAS, Dante
+# ESTUDIANTE: QUIROGA, Ian
+# GITHUB: pachusUwu - https://github.com/pachusUwu/conciencia-digital
 # Archivo: src/ley_celulares.py
 # Objetivo: Simular el filtro de decisiones que aplica un docente o el sistema escolar
 #           para saber si un estudiante puede usar el celular en el aula.
@@ -22,7 +23,7 @@ def leer_si_no(pregunta):
 print("==================================================")
 print("=== SISTEMA DE ASESORAMIENTO NORMATIVO ESCOLAR ===")
 print("==================================================")
-print(" Estudiantes: Ian Quiroga, Santino Laudati y Dante Iglesias")
+print(" Estudiante: Ian Quiroga | GitHub: pachusUwu")
 print("==================================================\n")
 
 motivo = input("=> Motivo por el que quiere usar el celular: ").strip()
