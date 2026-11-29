@@ -9,7 +9,8 @@ Simulador en **Python** del filtro de decisiones que aplica un docente o el sist
 | Dato | Valor |
 |---|---|
 | Estudiante | Ian Quiroga |
-| Cuenta de GitHub (propietario) | [pachusUwu](https://github.com/pachusUwu) |
+| Cuenta de GitHub (usuario propietario) | [pachusUwu](https://github.com/pachusUwu) |
+| Nombre visible en GitHub | IanQuiroga |
 | Repositorio | https://github.com/pachusUwu/conciencia-digital |
 | Rama | `main` |
 

@@ -3,7 +3,7 @@
 # ACTIVIDAD 10 BIS: Simulador de Normativa de Celulares en el Aula (Ley 15.678)
 # DOCENTE: Mansilla Muñoz York Elías
 # ESTUDIANTE: QUIROGA, Ian
-# GITHUB: pachusUwu - https://github.com/pachusUwu/conciencia-digital
+# GITHUB: pachusUwu (nombre visible: IanQuiroga) - https://github.com/pachusUwu/conciencia-digital
 # Archivo: src/ley_celulares.py
 # Objetivo: Simular el filtro de decisiones que aplica un docente o el sistema escolar
 #           para saber si un estudiante puede usar el celular en el aula.
