@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual documenta el script **ley_celulares.py** del proyecto **conciencia-digital**. El programa simula el filtro de decisiones que aplica un docente o el sistema escolar para saber si un estudiante puede usar el celular en el aula, según la Ley 15.678 de la Provincia de Buenos Aires. Explica las variables, la estructura condicional, cómo ejecutarlo, las pruebas realizadas y cómo extenderlo.
